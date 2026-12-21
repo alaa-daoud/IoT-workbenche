@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP01",
+  "type": "object",
+  "properties": {
+    "run": {
+      "type": "string",
+      "minLength": 1
+    },
+    "phase": {
+      "enum": [
+        "ready",
+        "running",
+        "paused",
+        "archived"
+      ]
+    },
+    "action": {
+      "enum": [
+        "start",
+        "pause",
+        "resume",
+        "stop",
+        "abort"
+      ]
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "clock": {
+      "enum": [
+        "virtual",
+        "paced"
+      ]
+    }
+  },
+  "required": [
+    "run",
+    "phase",
+    "action",
+    "tick",
+    "clock"
+  ],
+  "additionalProperties": false
+}

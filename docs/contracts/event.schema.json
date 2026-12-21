@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP01",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "1.0.0"
+    },
+    "run": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "port": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "observation",
+        "command",
+        "fault"
+      ]
+    },
+    "payload": {},
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quality": {
+      "enum": [
+        "good",
+        "stale",
+        "invalid"
+      ]
+    },
+    "clock": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "correlation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "enum": [
+        "simulated",
+        "emulated",
+        "physical"
+      ]
+    },
+    "replay": {
+      "type": "boolean"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expiry": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "parent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceTime": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ingressTime": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uncertaintyMs": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "schema",
+    "run",
+    "id",
+    "source",
+    "port",
+    "kind",
+    "payload",
+    "unit",
+    "quality",
+    "clock",
+    "tick",
+    "correlation",
+    "origin",
+    "replay",
+    "sequence"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "command"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "target",
+          "expiry"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "origin": {
+            "const": "physical"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "ingressTime",
+          "uncertaintyMs"
+        ]
+      }
+    }
+  ]
+}

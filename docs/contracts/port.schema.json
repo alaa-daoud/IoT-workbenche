@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP03",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "telemetry",
+        "command",
+        "network",
+        "environment",
+        "management"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "in",
+        "out"
+      ]
+    },
+    "valueType": {
+      "enum": [
+        "number",
+        "boolean",
+        "frame",
+        "object"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bounds": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      ]
+    },
+    "periodMs": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "deadlineMs": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "maxConnections": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "delivery": {
+      "enum": [
+        "best-effort",
+        "at-least-once",
+        "ordered"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "direction",
+    "valueType",
+    "unit",
+    "bounds",
+    "periodMs",
+    "deadlineMs",
+    "maxConnections",
+    "delivery"
+  ],
+  "additionalProperties": false
+}

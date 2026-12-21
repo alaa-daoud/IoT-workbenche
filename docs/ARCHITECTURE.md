@@ -154,3 +154,22 @@ flowchart LR
 ```
 
 Each arrow represents a new preflight and run. Retain the graph only if contracts match. A safe rollback stops the old source before rebinding. A failed match blocks substitution. No live hot swap or fidelity guarantee is implied.
+
+## Phase-one service boundaries
+
+The following services are public boundaries. Teams pin [contract records](contracts/README.md) under the [integration rules](INTEGRATION_RULES.md). Use a local fixture for each unavailable service.
+
+| Service | Owner | Request → outcome |
+|---|---|---|
+| Registry | SP-WP03-02 | resolve type and version → immutable manifest |
+| Configuration manager | SP-WP03-03 | resolve profiles and overrides → effective settings or diagnostics |
+| Scenario management | SP-WP15-01 | load layered graph → validated references |
+| Local run management | SP-WP01-03 | validate manifest, start, pause, resume, stop → phase and cleanup receipt |
+| Simulation runtime | SP-WP01-02 | advance to allowed horizon → committed tick |
+| Event distribution | SP-WP01-01 | schedule and dispatch accepted envelopes → ordered subscriber deliveries |
+| Monitoring | SP-WP12-01 | subscribe by logical ID → bounded trace with gaps |
+| Recording | SP-WP22-01 | persist accepted stream → integrity-marked archive |
+
+WP12 exports a small trace for early experiments. WP22 owns durable recording. WP14 manually selects a read-only overlay for the local manager. WP18 supplies the early monotonic clock mapping and later drift analysis. WP23 adds distributed reservations, deployment barriers and rollback. It delegates every local transition to WP01.
+
+The [scenario contract](contracts/SCENARIO_CONTRACT.md) projects five views from one node set. A sensor may be installed in a room, attached to an access point, feed a rule, sample a thermal field and receive managed configuration through separate edges. Changing its [provider](contracts/PROVIDER_BINDING_CONTRACT.md) preserves these logical references.

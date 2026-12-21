@@ -21,9 +21,7 @@ Language-neutral signatures describe obligations only. Package briefs name speci
 
 An envelope requires schema version, run ID, event ID, logical source and port, kind, typed payload, unit, quality, clock ID, tick and correlation ID. Include parent ID for derived events. Preserve physical source time, ingress time and uncertainty when available. Commands also require expiry and target. A receipt does not establish physical effect. Require independent state confirmation for that conclusion.
 
-```json
-{"schema":"1.0.0","run":"trial-a","id":"e7","source":"room.temp","port":"reading","kind":"observation","payload":29,"unit":"Cel","quality":"good","clock":"virtual","tick":7000,"correlation":"cycle7"}
-```
+See the [canonical event record](contracts/EVENT_CONTRACT.md).
 
 Use (run, source, id) for deduplication. Order accepted events by ascending (tick, numeric priority, insertion sequence). Persist sequence at single-writer ingress. Within a tick, process the minimum pending key after each callback. Reject past virtual ticks. Bound queues and same-tick work per run. Overflow faults control paths and marks telemetry gaps. Never retry expired commands.
 
@@ -34,3 +32,5 @@ Scenario export separates graph, layouts, rules, version pins and binding overla
 Errors include code, field path, logical ID, retryability and a sanitized diagnostic. Distinguish invalid configuration, incompatible port, unavailable provider, unauthorized action, missed deadline and internal fault. Retry transient reads within a bounded budget. Faulted providers stop accepting commands and require review before restart.
 
 Use semantic versions for contracts independently of releases. Optional additive fields require a minor bump, incompatible semantics a major bump and clarifications a patch. Reject unsupported majors and unknown required features. Preserve old fixtures for migration tests.
+
+The [contract registry](contracts/README.md) governs record shapes. Treat these operations as service semantics. Apply [mandatory rules](INTEGRATION_RULES.md) to all providers.

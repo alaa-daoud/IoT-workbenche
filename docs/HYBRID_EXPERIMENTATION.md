@@ -28,3 +28,5 @@ Capture raw observations where authorized, normalized envelopes, clock mappings,
 ## Failure containment
 
 Default to read-only. Require explicit lab authorization, bounded commands, independent watchdog, local emergency stop and a verified safe state before enabling any physical write. On disconnect revoke authority, expire queued commands and rely on a local cutoff independent of the bridge. Require manual rearming. Confine network emulation and reversible fault profiles to isolated test links with automatic cleanup. Never impair a physical safety channel.
+
+The [binding](contracts/PROVIDER_BINDING_CONTRACT.md), [runtime](contracts/RUNTIME_CONTRACT.md) and [network](contracts/NETWORK_CONTRACT.md) contracts specify the minimum early interfaces. Apply [IR13 and IR17](INTEGRATION_RULES.md) for all modes.

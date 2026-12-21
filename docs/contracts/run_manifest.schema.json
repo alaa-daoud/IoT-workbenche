@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP15",
+  "type": "object",
+  "properties": {
+    "run": {
+      "type": "string",
+      "minLength": 1
+    },
+    "graphDigest": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ruleDigest": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profilesRef": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bindingsRef": {
+      "type": "string",
+      "minLength": 1
+    },
+    "clockPolicy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "versionsRef": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidenceRef": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "run",
+    "graphDigest",
+    "ruleDigest",
+    "profilesRef",
+    "bindingsRef",
+    "clockPolicy",
+    "seed",
+    "versionsRef",
+    "evidenceRef"
+  ],
+  "additionalProperties": false
+}

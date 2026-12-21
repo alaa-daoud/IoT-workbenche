@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP14 initially, WP16 for inventory extensions",
+  "type": "object",
+  "properties": {
+    "instance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "simulated",
+        "emulated",
+        "physical"
+      ]
+    },
+    "access": {
+      "const": "read-only"
+    },
+    "twin": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "instance",
+    "provider",
+    "mode",
+    "access",
+    "twin"
+  ],
+  "additionalProperties": false
+}
