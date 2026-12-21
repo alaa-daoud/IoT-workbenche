@@ -13,3 +13,8 @@
 - [Testing Strategy](TESTING_STRATEGY.md)
 - [Decision log](adr/README.md)
 - [Assignments and dependency matrix](work-packages/README.md)
+- [Integration Rules](INTEGRATION_RULES.md)
+- [Student Project Guidelines](STUDENT_PROJECT_GUIDELINES.md)
+- [Integration Test Kit](INTEGRATION_TEST_KIT.md)
+- [Contracts](contracts/README.md)
+- [Student-Projects](student-projects/README.md)

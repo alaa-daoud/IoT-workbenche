@@ -1,5 +1,7 @@
 # Research vision
 
+Use the [integration rules](INTEGRATION_RULES.md) and distinguish [module assessment](STUDENT_PROJECT_GUIDELINES.md) from platform release gates.
+
 An electronic bench lets students connect instruments and replace a part while observing the circuit. IoT-WB should offer that workflow across software, networks and physical equipment. A learner starts with a drag-and-drop palette and compatible defaults. An advanced user edits profiles, controller behavior, timing and network conditions. A researcher exports the exact setup and observations.
 
 | Setting | Experiment | Evidence |

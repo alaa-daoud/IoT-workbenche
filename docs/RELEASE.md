@@ -1,5 +1,7 @@
 # v0.1.0 — Hybrid Smart Home Demonstrator
 
+Use the [integration rules](INTEGRATION_RULES.md) and distinguish [module assessment](STUDENT_PROJECT_GUIDELINES.md) from platform release gates.
+
 Proposed release gate. No implementation or lab validation has occurred.
 
 ## Saved scenario
