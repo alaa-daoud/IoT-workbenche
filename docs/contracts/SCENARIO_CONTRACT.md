@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Load a logical node list and directed view edges into a consistent graph. Use the [record schema](scenario.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Load a logical node list and directed view edges into a consistent graph. Use the [record schema](scenario.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Resolve each endpoint against exactly one node and a compatible port. Reuse IDs across layers. Deployment describes placement and cabling, network edges describe forwarding, application edges describe information flow, environment edges couple fields and management edges grant no authority by themselves. Never infer a packet route from an application edge
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Resolve each endpoint against exactly one node and a compatible port. Reuse IDs across layers. Deployment describes placement and cabling, network edges describe forwarding, application edges describe information flow, environment edges couple fields and management edges grant no authority by themselves. Never infer a packet route from an application edge.
 
 ## Failure and acceptance tests
 

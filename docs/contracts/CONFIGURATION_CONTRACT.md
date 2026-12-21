@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Resolve a profile and explicit overrides to an effective sampling configuration. Use the [record schema](configuration.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Resolve a profile and explicit overrides to an effective sampling configuration. Use the [record schema](configuration.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. This initial profile covers sampling only. Validate overrides against the selected type schema, apply them over defaults and validate again. Store the immutable effective result with the run. The example resolves to 500 ms. Other component families need their own approved schemas
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. This initial profile covers sampling only. Validate overrides against the selected type schema, apply them over defaults and validate again. Store the immutable effective result with the run. The example resolves to 500 ms. Other component families need their own approved schemas.
 
 ## Failure and acceptance tests
 

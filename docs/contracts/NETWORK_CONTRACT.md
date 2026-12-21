@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Resolve a link policy and return delivery evidence for a frame. Use the [record schema](network.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Resolve a link policy and return delivery evidence for a frame. Use the [record schema](network.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Abstract simulation applies aggregate loss and delay. Packet simulation schedules individual frames and queue events. Emulation carries real traffic on isolated lab links under wall time. Physical transport uses approved real interfaces. Attribute delay once per segment and record the boundary. Delivery never proves application processing
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Abstract simulation applies aggregate loss and delay. Packet simulation schedules individual frames and queue events. Emulation carries real traffic on isolated lab links under wall time. Physical transport uses approved real interfaces. Attribute delay once per segment and record the boundary. Delivery never proves application processing.
 
 ## Failure and acceptance tests
 

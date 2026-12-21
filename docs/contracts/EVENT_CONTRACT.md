@@ -4,11 +4,15 @@
 
 ## Purpose, inputs and outputs
 
-Publish a normalized event and return an acceptance ticket. Use the [record schema](event.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Publish a normalized event and return an acceptance ticket. Use the [record schema](event.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Deduplicate on run, source and ID. Check payload against the port. Preserve original execution origin during replay and mark playback separately. Map physical time before dispatch. Correlate derived events by parent ID. Commands require target and expiry before routing
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Deduplicate on run, source and ID. Check payload against the port. Preserve original execution origin during replay and mark playback separately. Map physical time before dispatch. Correlate derived events by parent ID. Commands require target and expiry before routing.
+
+## Conditional records and ordering
+
+For every physical origin include ingressTime and uncertaintyMs. Preserve sourceTime where available. Use RFC 3339 timestamps for wall observations. Derivations carry parent. Commands require target and expiry in the selected clock ticks. Reject expiry at or before dispatch. Source sequence is distinct from the scheduler insertion counter. Numeric priority and insertion order belong to the scheduler ticket. Require a separate replay run identifier and refuse physical routing on playback.
 
 ## Failure and acceptance tests
 

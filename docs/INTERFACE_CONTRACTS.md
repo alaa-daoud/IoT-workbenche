@@ -19,9 +19,7 @@ Language-neutral signatures describe obligations only. Package briefs name speci
 
 ## Data plane
 
-An envelope requires schema version, run ID, event ID, logical source and port, kind, typed payload, unit, quality, clock ID, tick and correlation ID. Include parent ID for derived events. Preserve physical source time, ingress time and uncertainty when available. Commands also require expiry and target. A receipt does not establish physical effect. Require independent state confirmation for that conclusion.
-
-See the [canonical event record](contracts/EVENT_CONTRACT.md).
+Use the [canonical event record](contracts/EVENT_CONTRACT.md) for all fields and conditional metadata. A receipt does not establish physical effect. Require independent state confirmation for that conclusion.
 
 Use (run, source, id) for deduplication. Order accepted events by ascending (tick, numeric priority, insertion sequence). Persist sequence at single-writer ingress. Within a tick, process the minimum pending key after each callback. Reject past virtual ticks. Bound queues and same-tick work per run. Overflow faults control paths and marks telemetry gaps. Never retry expired commands.
 

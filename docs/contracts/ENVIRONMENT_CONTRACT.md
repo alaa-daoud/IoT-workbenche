@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Integrate one declared effect into the next field sample. Use the [record schema](environment.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Integrate one declared effect into the next field sample. Use the [record schema](environment.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Match units before applying the effect. For this reference linear field add rate times step in seconds. Expect 24 °C after one second. Zero-step loops are forbidden. Publish solver and calibration limits
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Match units before applying the effect. For this reference linear field add rate times step in seconds. Expect 24 °C after one second. Zero-step loops are forbidden. Publish solver and calibration limits.
 
 ## Failure and acceptance tests
 

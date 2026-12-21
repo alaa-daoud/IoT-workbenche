@@ -30,30 +30,30 @@ Read the [allocation rules](../GOVERNANCE.md) and [roadmap](../ROADMAP.md). Sele
 
 ## Dependency matrix
 
-Rows consume columns. C requires a contract agreement before development, I identifies an optional implementation for integrated operation and V identifies a partner needed only for final scenario validation. A dot means no direct dependency. CI combines both roles. V is a test relationship and carries no production dependency. At project level use the specific record subset, doubles and acceptance cases in the linked briefs. Within a package pin sibling contracts and substitute doubles. No team waits for another implementation to start.
+Rows consume columns. C requires a contract agreement before development, I identifies an optional implementation for integrated operation and V identifies a partner needed only for final scenario validation. A dot means no direct dependency. CI combines both roles. CV adds a validation relationship to a contract. CIV means the same parent supplies a production feature and separately supports scenario validation. V is a test relationship and carries no production dependency. At project level use the specific record subset, doubles and acceptance cases in the linked briefs. Within a package pin sibling contracts and substitute doubles. No team waits for another implementation to start.
 
 | WP |01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|17|18|19|20|21|22|23|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|WP01|.|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP02|.|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP03|.|.|.|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP01|.|.|CI|.|.|.|.|.|.|.|.|.|.|C|CV|.|.|.|.|.|.|.|.|
+|WP02|C|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP03|C|.|.|.|.|C|.|.|.|C|.|.|.|C|CV|.|.|.|.|.|.|.|.|
 |WP04|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
 |WP05|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP06|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP07|.|.|.|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP08|.|.|CI|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP06|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP07|C|.|C|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP08|C|.|CI|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
 |WP09|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
 |WP10|CI|.|.|CI|CI|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP11|.|.|CI|CI|CI|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP12|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP13|.|.|CI|.|.|.|.|CI|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
-|WP14|.|.|.|CI|CI|CI|.|CI|.|.|CI|CI|.|.|V|.|.|.|.|.|.|.|.|
-|WP15|.|CI|.|.|.|CI|.|.|.|.|CI|CI|.|.|.|.|.|.|.|.|.|.|V|
-|WP16|.|.|CI|.|.|.|.|.|.|.|.|.|CI|.|V|.|.|.|.|.|.|.|.|
-|WP17|.|.|.|.|.|.|.|CI|.|.|.|.|.|.|V|CI|.|.|.|.|.|.|.|
-|WP18|CI|.|.|.|.|.|.|.|.|.|.|.|.|.|V|.|CI|.|.|.|.|.|.|
-|WP19|.|.|.|.|.|.|.|.|.|.|.|.|.|.|V|CI|CI|CI|.|.|.|.|.|
-|WP20|.|.|.|.|.|CI|.|.|.|.|.|.|CI|.|V|.|.|CI|.|.|.|.|.|
-|WP21|.|.|.|.|.|.|.|.|.|.|.|.|CI|.|V|.|CI|CI|.|.|.|.|.|
-|WP22|.|.|.|.|.|.|.|.|.|.|.|CI|.|.|V|.|CI|CI|.|.|.|.|.|
-|WP23|.|.|.|.|.|.|.|.|.|.|.|.|.|CI|CIV|.|.|CI|CI|CI|CI|CI|.|
+|WP11|C|.|CI|CI|CI|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP12|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP13|C|.|CI|.|.|.|.|CI|.|.|.|.|.|C|V|.|.|.|.|.|.|.|.|
+|WP14|C|.|C|CI|CI|CI|.|CI|.|.|CI|CI|.|.|CV|.|.|.|.|.|.|.|.|
+|WP15|C|CI|C|.|.|CI|.|.|.|.|CI|CI|.|.|.|.|.|.|.|.|.|.|V|
+|WP16|.|.|CI|.|.|.|.|.|.|.|.|.|CI|C|V|.|.|.|.|.|.|.|.|
+|WP17|C|.|C|.|.|.|.|CI|.|.|.|.|.|C|V|CI|.|.|.|.|.|.|.|
+|WP18|CI|.|.|.|.|.|.|.|.|.|.|.|.|.|CV|.|CI|.|.|.|.|.|.|
+|WP19|C|.|.|.|.|.|.|.|.|.|.|.|.|C|V|CI|CI|CI|.|.|.|.|.|
+|WP20|C|.|.|.|.|CI|.|.|.|.|.|.|CI|.|V|.|.|CI|.|.|.|.|.|
+|WP21|C|.|.|.|.|.|.|.|.|C|.|.|CI|C|V|.|CI|CI|.|.|.|.|.|
+|WP22|C|.|.|.|.|.|.|.|.|.|.|CI|.|.|CV|.|CI|CI|.|.|.|.|.|
+|WP23|C|.|.|.|.|.|.|.|.|.|.|.|.|CI|CIV|.|.|CI|CI|CI|CI|CI|.|

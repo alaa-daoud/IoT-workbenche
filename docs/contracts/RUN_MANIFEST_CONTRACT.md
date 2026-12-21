@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Freeze the resolved inputs for a run and return an immutable manifest reference. Use the [record schema](run_manifest.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Freeze the resolved inputs for a run and return an immutable manifest reference. Use the [record schema](run_manifest.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Resolve immutable graph, rule, effective profile, binding, clock policy and version references. Record seed and evidence location. Compare graph and rule digests separately across swaps. Refuse missing pins. Preserve sanitized references only. Replaying a recording cannot authorize external writes
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Resolve immutable graph, rule, effective profile, binding, clock policy and version references. Record seed and evidence location. Compare graph and rule digests separately across swaps. Refuse missing pins. Preserve sanitized references only. Replaying a recording cannot authorize external writes.
 
 ## Failure and acceptance tests
 

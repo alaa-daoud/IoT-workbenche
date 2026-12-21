@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Check a named endpoint against a peer and return a compatible edge or a diagnostic. Use the [record schema](port.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Check a named endpoint against a peer and return a compatible edge or a diagnostic. Use the [record schema](port.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Match kind, output to input, value type and unit. Require producer range inside consumer range, sufficient cardinality and a delivery guarantee accepted by the consumer. Enforce maximum connections per endpoint. Check sample period and worst-case latency against the receiver budget. Scalar numeric bounds are inclusive. Use unit 1 for dimensionless values and null bounds for nonnumeric types. Require a reviewed explicit adapter for conversions
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. Match kind, output to input, value type and unit. Require producer range inside consumer range, sufficient cardinality and a delivery guarantee accepted by the consumer. Enforce maximum connections per endpoint. Check sample period and worst-case latency against the receiver budget. Scalar numeric bounds are inclusive. Use unit 1 for dimensionless values and null bounds for nonnumeric types. Require a reviewed explicit adapter for conversions.
 
 ## Failure and acceptance tests
 

@@ -2,6 +2,8 @@
 
 Choose any of 71 proposals across 23 [parent packages](../work-packages/README.md). Agree on contract snapshots first. P0 denotes foundation, P1 expansion and P2 research. Mode indicates primary relevance. Estimates are proposed total team-hours. Reserve the ID subdirectory in each brief. Follow the [guide](../STUDENT_PROJECT_GUIDELINES.md) and [rules](../INTEGRATION_RULES.md).
 
+[Issue link migration after approval](LINK_MIGRATION.md)
+
 ## Foundation
 
 [SP-WP01-01](WP01/SP-WP01-01.md), [SP-WP01-02](WP01/SP-WP01-02.md), [SP-WP01-03](WP01/SP-WP01-03.md), [SP-WP02-01](WP02/SP-WP02-01.md), [SP-WP02-02](WP02/SP-WP02-02.md), [SP-WP02-03](WP02/SP-WP02-03.md), [SP-WP02-04](WP02/SP-WP02-04.md), [SP-WP03-01](WP03/SP-WP03-01.md), [SP-WP03-02](WP03/SP-WP03-02.md), [SP-WP03-03](WP03/SP-WP03-03.md), [SP-WP03-04](WP03/SP-WP03-04.md), [SP-WP04-01](WP04/SP-WP04-01.md), [SP-WP04-02](WP04/SP-WP04-02.md), [SP-WP05-01](WP05/SP-WP05-01.md), [SP-WP05-02](WP05/SP-WP05-02.md), [SP-WP06-01](WP06/SP-WP06-01.md), [SP-WP06-03](WP06/SP-WP06-03.md), [SP-WP06-04](WP06/SP-WP06-04.md), [SP-WP08-01](WP08/SP-WP08-01.md), [SP-WP11-01](WP11/SP-WP11-01.md), [SP-WP12-01](WP12/SP-WP12-01.md), [SP-WP13-01](WP13/SP-WP13-01.md), [SP-WP14-01](WP14/SP-WP14-01.md), [SP-WP15-01](WP15/SP-WP15-01.md), [SP-WP15-02](WP15/SP-WP15-02.md), [SP-WP18-01](WP18/SP-WP18-01.md)

@@ -4,11 +4,11 @@
 
 ## Purpose, inputs and outputs
 
-Resolve an immutable type definition and scenario-local instance into a typed logical node. Use the [record schema](component.schema.json) for the input data model. Fields are mandatory. Examples are independent records.
+Resolve an immutable type definition and scenario-local instance into a typed logical node. Use the [record schema](component.schema.json) for the input data model. The schema lists required fields and conditional requirements. Examples are independent records.
 
 ## Preconditions and postconditions
 
-Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. The registry key is type plus version. Match instance.typeRef exactly. Resolve schema and port references once per type. Store configuration, provider lease and mutable observed state separately. Two instances may share a type but never an ID in one scenario. A new binding preserves instance identity
+Validate the shape and resolve referenced IDs against the pinned fixture before accepting input. The registry key is type plus version. Match instance.typeRef exactly. Resolve schema and port references once per type. Store configuration, provider lease and mutable observed state separately. Two instances may share a type but never an ID in one scenario. A new binding preserves instance identity.
 
 ## Failure and acceptance tests
 
