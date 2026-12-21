@@ -1,0 +1,73 @@
+{
+  "graph": {
+    "nodes": [
+      "room.temp",
+      "policy"
+    ],
+    "edges": [
+      {
+        "layer": "application",
+        "source": "room.temp",
+        "outPort": "reading",
+        "target": "policy",
+        "inPort": "input"
+      }
+    ]
+  },
+  "input": [
+    {
+      "schema": "1.0.0",
+      "run": "trial-a",
+      "id": "e7",
+      "source": "room.temp",
+      "port": "reading",
+      "kind": "observation",
+      "payload": 29,
+      "unit": "Cel",
+      "quality": "good",
+      "clock": "virtual",
+      "tick": 7000,
+      "correlation": "cycle7",
+      "origin": "simulated",
+      "replay": false,
+      "sequence": 7
+    },
+    {
+      "schema": "1.0.0",
+      "run": "trial-a",
+      "id": "e7",
+      "source": "room.temp",
+      "port": "reading",
+      "kind": "observation",
+      "payload": 29,
+      "unit": "Cel",
+      "quality": "good",
+      "clock": "virtual",
+      "tick": 7000,
+      "correlation": "cycle7",
+      "origin": "simulated",
+      "replay": false,
+      "sequence": 7
+    }
+  ],
+  "expectedTrace": [
+    {
+      "schema": "1.0.0",
+      "run": "trial-a",
+      "id": "e7",
+      "source": "room.temp",
+      "port": "reading",
+      "kind": "observation",
+      "payload": 29,
+      "unit": "Cel",
+      "quality": "good",
+      "clock": "virtual",
+      "tick": 7000,
+      "correlation": "cycle7",
+      "origin": "simulated",
+      "replay": false,
+      "sequence": 7
+    }
+  ],
+  "duplicateCount": 1
+}
