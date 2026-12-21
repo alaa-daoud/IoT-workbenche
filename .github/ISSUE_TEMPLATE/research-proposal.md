@@ -1,7 +1,7 @@
 ---
-name: "Research proposal"
+name: "Research extension"
 about: "Plan a reproducible study"
-title: "[Research proposal] "
+title: "[Research extension] "
 ---
 
 <!-- Use synthetic examples only. Do not disclose credentials or personal data. -->
@@ -25,3 +25,7 @@ title: "[Research proposal] "
 ## Safety implications and required approvals
 
 <!-- Provide details here. -->
+
+## Scope and evidence
+
+<!-- Link the applicable project or parent, shared contract versions and IR01–IR20 evidence. -->

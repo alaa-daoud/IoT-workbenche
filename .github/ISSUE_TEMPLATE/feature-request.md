@@ -25,3 +25,7 @@ title: "[Feature request] "
 ## Safety implications and required approvals
 
 <!-- Provide details here. -->
+
+## Scope and evidence
+
+<!-- Link the applicable project or parent, shared contract versions and IR01–IR20 evidence. -->
