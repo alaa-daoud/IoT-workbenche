@@ -1,5 +1,7 @@
 # Candidate technology assessment
 
+Use the [integration rules](INTEGRATION_RULES.md) and distinguish [module assessment](STUDENT_PROJECT_GUIDELINES.md) from platform release gates.
+
 No stack is mandated or installed. Compare a minimal prototype against its alternative on the same fixtures, measuring setup effort, timing, memory, portability and licensing obligations. Require an ADR before adoption.
 
 | Candidate | Potential role | Advantage | Limitation | Alternative |

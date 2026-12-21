@@ -1,6 +1,6 @@
 # Student work package catalogue
 
-Read the [allocation rules](../GOVERNANCE.md) and [roadmap](../ROADMAP.md). Dependencies mean agreed contracts and fixtures first, integrated providers at acceptance.
+Read the [allocation rules](../GOVERNANCE.md) and [roadmap](../ROADMAP.md). Select [individual briefs](../student-projects/README.md) under the [integration rules](../INTEGRATION_RULES.md).
 
 | Brief | Lead responsibility | Paths |
 |---|---|---|
@@ -28,32 +28,32 @@ Read the [allocation rules](../GOVERNANCE.md) and [roadmap](../ROADMAP.md). Depe
 | [WP22](WP22.md) | Physical data recording and replay | hybrid/replay |
 | [WP23](WP23.md) | Hybrid scenario orchestration | hybrid/orchestration |
 
-## Direct dependency matrix
+## Dependency matrix
 
-Rows consume columns. X means required. Dots omit transitive dependencies. Numbers denote WP IDs.
+Rows consume columns. C requires a contract agreement before development, I identifies an optional implementation for integrated operation and V identifies a partner needed only for final scenario validation. A dot means no direct dependency. CI combines both roles. CV adds a validation relationship to a contract. CIV means the same parent supplies a production feature and separately supports scenario validation. V is a test relationship and carries no production dependency. At project level use the specific record subset, doubles and acceptance cases in the linked briefs. Within a package pin sibling contracts and substitute doubles. No team waits for another implementation to start.
 
-|WP|01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|17|18|19|20|21|22|23|
+| WP |01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|17|18|19|20|21|22|23|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|WP01|.|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP02|.|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP03|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP04|X|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP05|X|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP06|X|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP07|.|.|.|.|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP08|.|.|X|.|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP09|X|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP10|X|.|.|X|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP11|.|.|X|X|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP12|X|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP13|.|.|X|.|.|.|.|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|
-|WP14|.|.|.|X|X|X|.|X|.|.|X|X|.|.|.|.|.|.|.|.|.|.|.|
-|WP15|.|X|.|.|.|X|.|.|.|.|X|X|.|.|.|.|.|.|.|.|.|.|.|
-|WP16|.|.|X|.|.|.|.|.|.|.|.|.|X|.|.|.|.|.|.|.|.|.|.|
-|WP17|.|.|.|.|.|.|.|X|.|.|.|.|.|.|.|X|.|.|.|.|.|.|.|
-|WP18|X|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|X|.|.|.|.|.|.|
-|WP19|.|.|.|.|.|.|.|.|.|.|.|.|.|.|.|X|X|X|.|.|.|.|.|
-|WP20|.|.|.|.|.|X|.|.|.|.|.|.|X|.|.|.|.|X|.|.|.|.|.|
-|WP21|.|.|.|.|.|.|.|.|.|.|.|.|X|.|.|.|X|X|.|.|.|.|.|
-|WP22|.|.|.|.|.|.|.|.|.|.|.|X|.|.|.|.|X|X|.|.|.|.|.|
-|WP23|.|.|.|.|.|.|.|.|.|.|.|.|.|X|X|.|.|X|X|X|X|X|.|
+|WP01|.|.|CI|.|.|.|.|.|.|.|.|.|.|C|CV|.|.|.|.|.|.|.|.|
+|WP02|C|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP03|C|.|.|.|.|C|.|.|.|C|.|.|.|C|CV|.|.|.|.|.|.|.|.|
+|WP04|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP05|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP06|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP07|C|.|C|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP08|C|.|CI|.|.|CI|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP09|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP10|CI|.|.|CI|CI|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP11|C|.|CI|CI|CI|.|.|.|.|.|.|.|.|.|V|.|.|.|.|.|.|.|.|
+|WP12|CI|.|CI|.|.|.|.|.|.|.|.|.|.|.|CV|.|.|.|.|.|.|.|.|
+|WP13|C|.|CI|.|.|.|.|CI|.|.|.|.|.|C|V|.|.|.|.|.|.|.|.|
+|WP14|C|.|C|CI|CI|CI|.|CI|.|.|CI|CI|.|.|CV|.|.|.|.|.|.|.|.|
+|WP15|C|CI|C|.|.|CI|.|.|.|.|CI|CI|.|.|.|.|.|.|.|.|.|.|V|
+|WP16|.|.|CI|.|.|.|.|.|.|.|.|.|CI|C|V|.|.|.|.|.|.|.|.|
+|WP17|C|.|C|.|.|.|.|CI|.|.|.|.|.|C|V|CI|.|.|.|.|.|.|.|
+|WP18|CI|.|.|.|.|.|.|.|.|.|.|.|.|.|CV|.|CI|.|.|.|.|.|.|
+|WP19|C|.|.|.|.|.|.|.|.|.|.|.|.|C|V|CI|CI|CI|.|.|.|.|.|
+|WP20|C|.|.|.|.|CI|.|.|.|.|.|.|CI|.|V|.|.|CI|.|.|.|.|.|
+|WP21|C|.|.|.|.|.|.|.|.|C|.|.|CI|C|V|.|CI|CI|.|.|.|.|.|
+|WP22|C|.|.|.|.|.|.|.|.|.|.|CI|.|.|CV|.|CI|CI|.|.|.|.|.|
+|WP23|C|.|.|.|.|.|.|.|.|.|.|.|.|CI|CIV|.|.|CI|CI|CI|CI|CI|.|

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Proposed 1.0.0 pending supervisor approval. WP15",
+  "type": "object",
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "layer": {
+            "enum": [
+              "deployment",
+              "network",
+              "application",
+              "environment",
+              "management"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outPort": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "inPort": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "layer",
+          "source",
+          "outPort",
+          "target",
+          "inPort"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "nodes",
+    "edges"
+  ],
+  "additionalProperties": false
+}

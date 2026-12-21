@@ -9,3 +9,7 @@ Milestones are integration gates. A package can contribute a minimal slice first
 | 3 · Advanced hybrid experimentation | Apply WP13 resilience suite, WP16 enrollment → WP17 bridge → WP18 clock grants → WP19 twins, WP20 emulation, WP21 HIL and WP22 replay → WP23 coordination | Run virtual, physical and mixed inventories under authorization. Demonstrate stale twin detection, reversible link loss, ten safe cutoffs, offline replay without writes and complete cleanup after three faults |
 
 Baseline safety is mandatory in every phase. WP14 owns the paired experiment, then reuses WP17 for production of normalized events. WP15 owns shared scenario format and fixtures. WP23 owns execution coordination. See [dependencies](work-packages/README.md) for parallel work.
+
+## Early integration slice
+
+Before the phase-one demo, agree on [contracts](contracts/README.md), prepare SP-WP03-04 fixtures, use SP-WP15-01 for graph import, SP-WP01-03 for local lifecycle and SP-WP18-01 for clock mapping. Phase three extends these capabilities. Follow the [independent acceptance rules](INTEGRATION_RULES.md).

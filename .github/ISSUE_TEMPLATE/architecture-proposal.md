@@ -1,7 +1,7 @@
 ---
-name: "Architecture proposal"
+name: "Architecture decision proposal"
 about: "Propose a shared decision"
-title: "[Architecture proposal] "
+title: "[Architecture decision proposal] "
 ---
 
 <!-- Use synthetic examples only. Do not disclose credentials or personal data. -->
@@ -25,3 +25,7 @@ title: "[Architecture proposal] "
 ## Safety implications and required approvals
 
 <!-- Provide details here. -->
+
+## Scope and evidence
+
+<!-- Link the applicable project or parent, shared contract versions and IR01–IR20 evidence. -->

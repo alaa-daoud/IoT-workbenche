@@ -1,5 +1,7 @@
 # Proposed validation strategy
 
+Use the [integration rules](INTEGRATION_RULES.md) and distinguish [module assessment](STUDENT_PROJECT_GUIDELINES.md) from platform release gates.
+
 Each team supplies expected results before running its experiment. A reviewer repeats the demonstration from a clean scenario import.
 
 | Level | Fixture and oracle | Required evidence |

@@ -4,14 +4,18 @@ The personal repository remains the shared integration point. Each cohort inheri
 
 | Role | Accountability |
 |---|---|
-| Student group | Own one brief, negotiate fixtures with consumers, maintain issues, provide evidence and teach the successor team |
+| Student group | Own one student project, negotiate fixtures with consumers, maintain issues, provide evidence and teach the successor team |
 | Supervisor | Approve allocation, scope, research ethics, safety, licensing, architectural changes and release gates |
 | Integration lead | Maintain the dependency matrix, coordinate versions, repeat cross-team tests and report regressions |
 | Consumer reviewer | Verify compatibility using an independent fixture and review migration impact |
 
 At allocation, agree on a minimal integrated path and identify blocked dependencies. At each integration checkpoint review failures before extending scope. Escalate contested interfaces through an ADR with competing examples. Supervisors decide unresolved conflicts. Only authorized maintainers merge after review.
 
-## Suggested evaluation
+## Current allocation policy
+
+Assign individual [student projects](student-projects/README.md) within parent packages. Use the [proposed independent assessment](STUDENT_PROJECT_GUIDELINES.md) and [mandatory rules](INTEGRATION_RULES.md). A contract-compliant team incurs no penalty for absent peers. Integration leads track platform readiness separately.
+
+## Historical evaluation proposal (superseded for student grading)
 
 | Evidence | Weight |
 |---|---|

@@ -1,5 +1,7 @@
 # Proposed requirements and traceability
 
+Use the [integration rules](INTEGRATION_RULES.md) and distinguish [module assessment](STUDENT_PROJECT_GUIDELINES.md) from platform release gates.
+
 Each row specifies a required outcome at the indicated maturity. Evaluate using the [validation plan](TESTING_STRATEGY.md).
 
 | ID | Required behavior | Evidence | Lead | Phase |

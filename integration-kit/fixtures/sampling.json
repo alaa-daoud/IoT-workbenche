@@ -1,0 +1,20 @@
+{
+  "valid": {
+    "profile": "standard",
+    "defaults": {
+      "periodMs": 1000
+    },
+    "overrides": {
+      "periodMs": 500
+    }
+  },
+  "invalid": {
+    "profile": "standard",
+    "defaults": {
+      "periodMs": 1000
+    },
+    "overrides": {
+      "periodMs": 0
+    }
+  }
+}

@@ -221,3 +221,7 @@ Compact independent JSON examples. The candidate descriptor contract v1.0.0 is a
 ## Shared logical interface
 
 The first and last descriptors represent alternative resolutions of one node. Both expose `room.temp.reading` in degrees Celsius at a requested one-second cadence. Keep the logical descriptor fixed and resolve mode, provider metadata and binding from a run overlay. An ESP32 needs an appropriate sensing peripheral, firmware and verified calibration. Reject a board that cannot supply the specified observations. Binding references resolve through an approved inventory and contain no credentials.
+
+## Normalized model
+
+The eight legacy descriptors above are flattened teaching views. At interchange separate [type and instance](contracts/COMPONENT_CONTRACT.md), [structured ports](contracts/PORT_CONTRACT.md), [effective profile](contracts/CONFIGURATION_CONTRACT.md) and [binding](contracts/PROVIDER_BINDING_CONTRACT.md). Runtime state belongs to a run and revision, never the type definition.
